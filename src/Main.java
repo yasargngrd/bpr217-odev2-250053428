@@ -4,7 +4,7 @@ public class Main {
 
         System.out.println("BPR217 Ödev 2 | Yaşar Güngördü | 250053428");
 
-        Gonderi[] gonderiler = new Gonderi[6];
+        Gonderi[] gonderiler = new Gonderi[8];
 
         gonderiler[0] = new StandartGonderi("KG000001", "Ali", "Ahmet", 2);
         gonderiler[1] = new StandartGonderi("KG000002", "Mehmet", "Ayşe", 5);
@@ -15,8 +15,8 @@ public class Main {
         gonderiler[4] = new SogukZincirGonderi("KG000005", "Burak", "Elif", 3, -10);
         gonderiler[5] = new SogukZincirGonderi("KG000006", "Emre", "Deniz", 5, 4);
 
-//        gonderiler[6] = new UluslararasiGonderi("KG000007", "Ali", "John", 4, "Almanya", 100);
-//        gonderiler[7] = new UluslararasiGonderi("KG000008", "Ahmet", "David", 6, "İngiltere", 150);
+       gonderiler[6] = new UluslararasiGonderi("KG000007", "Ali", "John", 4, "Almanya", 100);
+       gonderiler[7] = new UluslararasiGonderi("KG000008", "Ahmet", "David", 6, "İngiltere", 150);
 
         double toplamCiro = 0;
         double toplamGun = 0;
